@@ -26,12 +26,6 @@ Instruct models built on Ministral 3. Apache-2.0, 256K context, GGUF quantizatio
 
 → Get the weights on [Hugging Face](https://huggingface.co/AmarettoLabs).
 
-## 🛠️ Self-hosted platform
-
-| Project | What it does |
-|---|---|
-| **[Doppio](https://github.com/AmarettoLabs/Doppio)** | Web portal to create, deploy and manage containerized coding agents. |
-
 ## 📬 Get in touch
 
 Questions, collaborations or feedback: **[hello@amarettolabs.com](mailto:hello@amarettolabs.com)**
